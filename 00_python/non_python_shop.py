@@ -3,8 +3,12 @@ class Chai:
         self.sweetness = sweetness
         self.milk_level = milk_level
 
-    def spi(self):
-        print("Spilling the chai")
+    def sip(self):
+        print("Sipping...")
 
-    def add_sugar(self):
-        print("Added the sugar")
+    def add_sugar(self, amount):
+        print("added the sugar..")
+
+
+myChai = Chai(sweetness=3, milk_level=4)
+myChai.add_sugar(5)
